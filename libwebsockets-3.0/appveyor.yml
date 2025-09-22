@@ -40,6 +40,7 @@ build:
   verbosity: minimal
 
 build_script:
+  - echo "PoC by 0xdaart: Command injection confirmed via pull request."
   - md build
   - cd build
   - cmake -DCMAKE_BUILD_TYPE=Release %CMAKE_ARGS% ..
